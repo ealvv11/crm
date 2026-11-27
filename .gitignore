@@ -1,0 +1,29 @@
+# Credenciales y configuraciones privadas
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Django
+*.sqlite3
+media/
+
+# React y Node.js
+node_modules/
+dist/
+build/
+
+# Copias de seguridad
+*.dump
+*.backup
+
+# Registros
+*.log
+
+# Archivos temporales de Windows
+Thumbs.db
